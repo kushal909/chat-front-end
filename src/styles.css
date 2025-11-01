@@ -1,0 +1,94 @@
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f2f5;
+  font-family: Arial, sans-serif;
+}
+
+.form-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.form-container input {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #0078ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.home {
+  display: flex;
+  width: 90%;
+  height: 80vh;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 25%;
+  background: #ececec;
+  padding: 10px;
+}
+
+.user {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.user.active {
+  background: #0078ff;
+  color: white;
+}
+
+.chat-section {
+  flex: 1;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.message {
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 8px;
+  max-width: 70%;
+}
+
+.sent {
+  background: #0078ff;
+  color: white;
+  align-self: flex-end;
+}
+.received {
+  background: #e0e0e0;
+  align-self: flex-start;
+}
+.input-area {
+  display: flex;
+  gap: 10px;
+}
